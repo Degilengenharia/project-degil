@@ -36,15 +36,12 @@
   .condensed {
     font-variation-settings: "wdth" 80;
   }
-  /* Papel milimetrado de prancheta, só no topo da página */
-  .drafting {
-    background-color: #F4F7F9;
+  /* Fundo do topo: azul-marinho profundo com luz suave */
+  .hero-bg {
+    background-color: #062B42;
     background-image:
-      linear-gradient(rgba(3, 70, 111, 0.07) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(3, 70, 111, 0.07) 1px, transparent 1px),
-      linear-gradient(rgba(3, 70, 111, 0.035) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(3, 70, 111, 0.035) 1px, transparent 1px);
-    background-size: 96px 96px, 96px 96px, 16px 16px, 16px 16px;
+      radial-gradient(60rem 40rem at 85% 20%, rgba(3, 70, 111, 0.9), transparent 70%),
+      radial-gradient(40rem 30rem at 0% 100%, rgba(240, 137, 29, 0.10), transparent 70%);
   }
   .btn {
     @apply inline-flex items-center justify-center gap-2 rounded-md px-5 py-3 text-base font-semibold transition-colors;

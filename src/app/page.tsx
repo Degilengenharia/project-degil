@@ -137,13 +137,13 @@ export default function Home() {
 
       <main>
         {/* Topo */}
-        <section className="drafting border-b border-line">
+        <section className="hero-bg text-white">
           <div className="mx-auto grid max-w-6xl items-center gap-14 px-5 pb-20 pt-14 lg:grid-cols-[1.05fr_0.95fr] lg:pb-24 lg:pt-20">
             <div>
-              <h1 className="display text-[2.75rem] text-navy sm:text-6xl lg:text-[4.25rem]">
+              <h1 className="display text-[2.75rem] text-white sm:text-6xl lg:text-[4.25rem]">
                 Vistorias de locação e laudos de engenharia em Porto Alegre
               </h1>
-              <p className="mt-6 max-w-xl text-lg leading-relaxed text-steel">
+              <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/75">
                 Cada vistoria registra fotos e vídeos de todos os ambientes e testa os itens elétricos e hidráulicos. O laudo chega em até 24 horas. Quando o problema é na construção, a engenharia diagnóstica encontra a causa e indica a solução.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
@@ -154,7 +154,7 @@ export default function Home() {
                   href={whatsapp("Olá! Vim pelo site da Degil e gostaria de um orçamento.")}
                   target="_blank"
                   rel="noopener"
-                  className="btn-ghost"
+                  className="btn-light"
                 >
                   <AiOutlineWhatsApp size={20} aria-hidden /> Falar no WhatsApp
                 </a>
@@ -163,7 +163,7 @@ export default function Home() {
                 href={SITE.googleProfile}
                 target="_blank"
                 rel="noopener"
-                className="mt-8 inline-flex items-center gap-2 text-sm text-steel hover:text-navy"
+                className="mt-8 inline-flex items-center gap-2 text-sm text-white/70 hover:text-white"
               >
                 <span className="flex text-signal" aria-hidden>
                   {[0, 1, 2, 3, 4].map((i) => <AiFillStar key={i} />)}
@@ -325,11 +325,19 @@ export default function Home() {
         </section>
 
         {/* Chamada final */}
-        <section className="drafting border-t border-line">
-          <div className="mx-auto flex max-w-6xl flex-col items-start gap-8 px-5 py-20 md:flex-row md:items-end md:justify-between">
+        <section className="relative overflow-hidden bg-ink text-white">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="https://images.pexels.com/photos/2030037/pexels-photo-2030037.jpeg?auto=compress&cs=tinysrgb&w=1800"
+            alt=""
+            aria-hidden
+            className="absolute inset-0 h-full w-full object-cover opacity-30"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-ink via-ink/85 to-ink/40" aria-hidden />
+          <div className="relative mx-auto flex max-w-6xl flex-col items-start gap-8 px-5 py-24 md:flex-row md:items-end md:justify-between">
             <div className="max-w-2xl">
-              <h2 className="display text-4xl text-navy sm:text-5xl">Não achou o seu caso?</h2>
-              <p className="mt-4 text-lg leading-relaxed text-steel">
+              <h2 className="display text-4xl sm:text-5xl">Não achou o seu caso?</h2>
+              <p className="mt-4 text-lg leading-relaxed text-white/80">
                 Conte o que está acontecendo. Dizemos se é caso de vistoria, de laudo ou de outro profissional.
               </p>
             </div>

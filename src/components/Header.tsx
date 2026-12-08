@@ -19,7 +19,7 @@ export const Header = () => {
   const [open, setOpen] = useState(false)
 
   return (
-    <div className="fixed inset-x-0 top-0 z-30 bg-ink/95 backdrop-blur">
+    <div className="fixed inset-x-0 top-0 z-30 bg-ink">
       <header className="mx-auto flex h-[72px] max-w-6xl items-center justify-between gap-6 px-5">
         <Link href="/" aria-label="Degil Engenharia, página inicial" className="shrink-0">
           <Image src={logo} width={128} height={64} alt="Degil Engenharia" priority />
