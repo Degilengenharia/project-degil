@@ -1,29 +1,50 @@
-import { Header } from '@/components/Header'
+import '@fontsource-variable/archivo/wdth.css'
 import './globals.css'
 import type { Metadata } from 'next'
-import { Inter } from 'next/font/google'
 import { Footer } from '@/components/Footer'
-
-const inter = Inter({ subsets: ['latin'] })
+import { SITE } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Degil Engenharia',
-  description: 'Degil Engenharia, serviços de Regularização de residências e comércios.'
+  metadataBase: new URL(SITE.url),
+  title: 'Degil Engenharia | Vistorias de locação e laudos técnicos em Porto Alegre',
+  description:
+    'Vistorias de entrada e saída com fotos, vídeos e laudo em até 24h. Engenharia diagnóstica, inspeção predial e regularização com ART. Porto Alegre e região metropolitana.',
+  openGraph: {
+    title: 'Degil Engenharia',
+    description:
+      'Vistorias de locação com laudo em até 24h e laudos técnicos de engenharia em Porto Alegre e região.',
+    url: SITE.url,
+    siteName: 'Degil Engenharia',
+    locale: 'pt_BR',
+    type: 'website',
+  },
 }
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode
-}) {
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfessionalService',
+  name: SITE.name,
+  url: SITE.url,
+  telephone: '+55' + SITE.phone,
+  email: SITE.email,
+  areaServed: SITE.cities.map((c) => ({ '@type': 'City', name: `${c}, RS` })),
+  openingHours: ['Mo-Fr 08:00-18:00', 'Sa 08:00-12:00'],
+  sameAs: [SITE.facebook],
+}
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="pt-BR">
-      <body className={`w-screen max-w-screen-xl m-auto bg-slate-200 ${inter.className}`}>
-        <div className="flex flex-col h-screen pt-[84px]">
+      <body className="font-sans">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+        <div className="flex min-h-screen flex-col pt-[72px]">
           {children}
           <Footer />
         </div>
       </body>
-    </html >
+    </html>
   )
 }

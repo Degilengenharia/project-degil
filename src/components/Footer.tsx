@@ -1,21 +1,60 @@
+import Image from "next/image"
 import Link from "next/link"
 import { BsFacebook } from "react-icons/bs"
+import { AiOutlineWhatsApp, AiOutlineMail } from "react-icons/ai"
+
+import logo from "@/assets/degil.png"
+import { SITE, whatsapp } from "@/lib/site"
 
 export const Footer = () => {
-    return (
-        <footer className="mt-40 flex flex-wrap justify-between items-center gap-5 p-5 lg:p-10">
-            <cite className="flex-1 min-w-full block leading-relaxed sm:min-w-[282px]">&quot;O sucesso nasce do querer, da determinação e persistência em se chegar a um objetivo. Mesmo não atingindo o alvo, quem busca e vence obstáculos, no mínimo fará coisas admiráveis&quot;. (José de Alencar)</cite>
-            <div className="flex flex-col flex-1 justify-center items-center gap-2 min-w-[187px]">
-                <Link href={"/privacy-policy"} className="underline">Privacy policy</Link>
-                <p>Degil engenharia @2023</p>
-            </div>
-            <Link
-                href={"https://www.facebook.com/degilengenharia"}
-                target="_blank"
-                className="flex justify-center flex-1 underline text-center"
-            >
-                <BsFacebook size={24} />
-            </Link>
-        </footer>
-    )
+  return (
+    <footer className="mt-auto bg-ink text-white/80">
+      <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-[1.2fr_1fr_1fr]">
+        <div>
+          <Image src={logo} width={150} height={75} alt="Degil Engenharia" />
+          <p className="mt-4 max-w-xs leading-relaxed">
+            Vistorias de locação e laudos de engenharia em Porto Alegre e região metropolitana.
+          </p>
+        </div>
+
+        <div>
+          <h2 className="font-semibold text-white">Contato</h2>
+          <ul className="mt-3 space-y-2">
+            <li>
+              <a href={whatsapp()} target="_blank" rel="noopener" className="inline-flex items-center gap-2 hover:text-white">
+                <AiOutlineWhatsApp aria-hidden /> {SITE.phoneLabel}
+              </a>
+            </li>
+            <li>
+              <a href={`mailto:${SITE.email}`} className="inline-flex items-center gap-2 hover:text-white">
+                <AiOutlineMail aria-hidden /> {SITE.email}
+              </a>
+            </li>
+            <li>
+              <a href={SITE.facebook} target="_blank" rel="noopener" className="inline-flex items-center gap-2 hover:text-white">
+                <BsFacebook aria-hidden /> facebook.com/degilengenharia
+              </a>
+            </li>
+          </ul>
+          <p className="mt-4 text-sm leading-relaxed">{SITE.hours}</p>
+        </div>
+
+        <div>
+          <h2 className="font-semibold text-white">Onde atendemos</h2>
+          <p className="mt-3 leading-relaxed">{SITE.cities.join(", ")}.</p>
+          <p className="mt-4 text-sm leading-relaxed">
+            Responsável técnico: {SITE.engineer}, engenheiro civil, {SITE.crea}.
+          </p>
+        </div>
+      </div>
+      <div className="border-t border-white/10">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-5 py-5 text-sm text-white/60">
+          <p>Degil Engenharia Ltda. CNPJ {SITE.cnpj}</p>
+          <Link href="/privacy-policy" className="underline hover:text-white">
+            Política de privacidade
+          </Link>
+        </div>
+      </div>
+    </footer>
+  )
 }

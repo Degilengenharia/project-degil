@@ -7,7 +7,7 @@ type MainComponentProps = HTMLAttributes<HTMLDivElement> & {
 
 export const MainComponent = ({ children, className }: MainComponentProps) => {
     return (
-        <main className={twMerge(`flex flex-col p-3 sm:px-10`, className)}>
+        <main className={twMerge(`mx-auto flex w-full max-w-6xl flex-col px-5 py-12`, className)}>
             {children}
         </main>
     )

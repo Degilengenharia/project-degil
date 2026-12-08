@@ -9,6 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
     "@hookform/resolvers": "^3.3.2",
     "next": "13.5.4",
     "nodemailer": "^6.9.6",

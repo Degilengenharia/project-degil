@@ -1,3 +1,74 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+  body {
+    @apply bg-paper text-ink antialiased;
+    font-variation-settings: "wdth" 100;
+  }
+  :focus-visible {
+    outline: 3px solid #F0891D;
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  /* Títulos em Archivo condensado: a voz técnica da marca */
+  .display {
+    font-variation-settings: "wdth" 72;
+    font-weight: 750;
+    letter-spacing: -0.01em;
+    line-height: 1.02;
+  }
+  .condensed {
+    font-variation-settings: "wdth" 80;
+  }
+  /* Papel milimetrado de prancheta, só no topo da página */
+  .drafting {
+    background-color: #F4F7F9;
+    background-image:
+      linear-gradient(rgba(3, 70, 111, 0.07) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(3, 70, 111, 0.07) 1px, transparent 1px),
+      linear-gradient(rgba(3, 70, 111, 0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(3, 70, 111, 0.035) 1px, transparent 1px);
+    background-size: 96px 96px, 96px 96px, 16px 16px, 16px 16px;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-md px-5 py-3 text-base font-semibold transition-colors;
+  }
+  .btn-signal {
+    @apply btn bg-signal text-ink hover:bg-[#F7A24A];
+  }
+  .btn-ghost {
+    @apply btn border-2 border-navy text-navy hover:bg-navy hover:text-white;
+  }
+  .btn-light {
+    @apply btn border-2 border-white/70 text-white hover:bg-white hover:text-ink;
+  }
+}
+
+/* Entrada única do laudo no topo */
+@keyframes sheet-in {
+  from { opacity: 0; transform: translateY(18px) rotate(1.5deg); }
+  to { opacity: 1; transform: translateY(0) rotate(1.5deg); }
+}
+@keyframes stamp-in {
+  0% { opacity: 0; transform: scale(1.6) rotate(-14deg); }
+  70% { opacity: 1; transform: scale(0.95) rotate(-8deg); }
+  100% { opacity: 1; transform: scale(1) rotate(-8deg); }
+}
+.sheet { animation: sheet-in 700ms cubic-bezier(.2,.7,.2,1) both; transform: rotate(1.5deg); }
+.stamp { animation: stamp-in 500ms 900ms cubic-bezier(.2,.7,.2,1) both; transform: rotate(-8deg); }
