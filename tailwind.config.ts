@@ -20,25 +20,6 @@ const config: Config = {
       fontFamily: {
         sans: ['"Archivo Variable"', "Arial", "sans-serif"],
       },
-      backgroundColor: {
-        primary: "#03466e",
-        secondary: "#ed631d",
-        hover: "#303f47"
-      },
-      textColor: {
-        primary: "#03466e",
-        secondary: "#ed631d",
-        hover: "#303f47",
-        serviceTitle: "#f7bb5d"
-      },
-      borderColor: {
-        primary: "#03466e",
-        secondary: "#ed631d",
-        hover: "#303f47"
-      },
-      backgroundImage: {
-        'bg-degil': "url('../assets/bg-degil.png')",
-      }
     },
     screens: {
       'xs': '544px',
