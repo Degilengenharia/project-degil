@@ -1,6 +1,8 @@
 import { Header } from "@/components/Header"
 import { InspectionSheet } from "@/components/home/InspectionSheet"
 import { SITE, whatsapp } from "@/lib/site"
+import { catalog } from "@/lib/catalog"
+import Link from "next/link"
 import { AiOutlineWhatsApp, AiFillStar } from "react-icons/ai"
 import { BsCalendarCheck, BsArrowUpRight } from "react-icons/bs"
 
@@ -19,72 +21,21 @@ const situations = [
       { q: "Infiltração, mofo ou umidade", a: "Laudo que encontra a origem e indica o conserto" },
       { q: "Rachaduras ou fissuras", a: "Avaliação da causa e da gravidade" },
       { q: "Problema com construtora, condomínio ou vizinho", a: "Prova técnica para negociar com segurança" },
+      { q: "Vai ter obra ao lado", a: "Laudo cautelar de vizinhança" },
       { q: "O caso já virou processo", a: "Laudo técnico para instruir a ação" },
     ],
   },
   {
-    group: "Vai comprar, vender ou regularizar",
+    group: "Vai comprar, reformar ou regularizar",
     items: [
-      { q: "Vai comprar um imóvel", a: "Inspeção antes de fechar negócio" },
+      { q: "Vai receber um apartamento novo", a: "Vistoria de entrega das chaves" },
+      { q: "Vai reformar o apartamento", a: "ART e plano de reforma para o síndico" },
       { q: "Construiu ou ampliou sem aprovação", a: "Regularização da obra na prefeitura" },
       { q: "Vai vender, financiar ou fazer inventário", a: "Construção averbada na matrícula" },
-      { q: "O condomínio precisa planejar a manutenção", a: "Inspeção predial conforme a NBR 16747" },
+      { q: "O condomínio precisa da inspeção predial", a: "Inspeção predial e laudo de marquise" },
+      { q: "O prédio ou o comércio precisa do alvará dos Bombeiros", a: "PPCI e renovação do alvará" },
+      { q: "Inventário, partilha ou venda", a: "Avaliação do imóvel com laudo" },
     ],
-  },
-]
-
-const services = [
-  {
-    id: "vistoria",
-    title: "Vistoria de entrada e saída",
-    tag: "Laudo em até 24h",
-    lead: "O registro completo do estado do imóvel, para o contrato começar e terminar sem discussão.",
-    points: [
-      "Fotos e vídeos de todos os ambientes",
-      "Teste de portas, janelas, armários e dos itens elétricos e hidráulicos",
-      "Áreas externas, portões, motores, piscinas e banheiras",
-      "Saída comparada com a vistoria de entrada",
-      "Valor calculado pela metragem, pela mobília e pela área externa",
-    ],
-    cta: { label: "Agendar vistoria", href: SITE.scheduleUrl, schedule: true },
-  },
-  {
-    id: "diagnostica",
-    title: "Engenharia diagnóstica",
-    tag: "Com ART",
-    lead: "Para quando algo não vai bem no imóvel e você precisa saber por quê, o quanto é grave e como resolver.",
-    points: [
-      "Inspeção no local, com medições e instrumentos",
-      "Causa, gravidade e solução recomendada para cada problema",
-      "Base nas normas da ABNT",
-      "Laudo assinado por engenheiro civil, aceito em acordos, seguros e processos",
-    ],
-    cta: { label: "Descrever meu problema", href: whatsapp("Olá! Vim pelo site e preciso de um laudo de engenharia diagnóstica. O problema é: "), schedule: false },
-  },
-  {
-    id: "inspecao",
-    title: "Inspeção predial",
-    tag: "NBR 16747, com ART",
-    lead: "Um retrato técnico do prédio para o síndico decidir onde investir primeiro.",
-    points: [
-      "Fachada, cobertura, estrutura e instalações avaliadas",
-      "Anomalias classificadas por prioridade",
-      "Plano de ação para levar à assembleia",
-    ],
-    cta: { label: "Pedir proposta para o condomínio", href: whatsapp("Olá! Vim pelo site e gostaria de uma proposta de inspeção predial para um condomínio."), schedule: false },
-  },
-  {
-    id: "regularizacao",
-    title: "Regularização de residência e comércio",
-    tag: "Com ART",
-    lead: "Imóvel em dia com a prefeitura vale mais, pode ser financiado e não trava venda nem inventário.",
-    points: [
-      "Análise da situação do imóvel na prefeitura e no registro",
-      "Levantamento, projeto e aprovação da obra",
-      "Habite-se e averbação da construção na matrícula",
-      "Desdobro, unificação de lotes e documentação para comércios",
-    ],
-    cta: { label: "Consultar meu imóvel", href: whatsapp("Olá! Vim pelo site e quero regularizar um imóvel."), schedule: false },
   },
 ]
 
@@ -122,7 +73,7 @@ const faq = [
   },
   {
     q: "Todos os serviços têm ART?",
-    a: "Os laudos de engenharia diagnóstica, a inspeção predial e a regularização são feitos com ART. A vistoria de locação é o registro do estado do imóvel para o contrato e não leva ART.",
+    a: "Engenharia diagnóstica, inspeção predial, regularização, ART de reforma, PPCI e avaliação de imóvel são feitos com ART. A vistoria de locação é o registro do estado do imóvel para o contrato e não leva ART.",
   },
   {
     q: "Quais cidades vocês atendem?",
@@ -236,7 +187,7 @@ export default function Home() {
           <div className="mx-auto max-w-6xl px-5 py-20">
             <h2 className="display text-4xl text-navy sm:text-5xl">Serviços</h2>
             <div className="mt-10 divide-y divide-line border-y border-line">
-              {services.map((s) => (
+              {catalog.map((s) => (
                 <article key={s.id} id={s.id} className="grid gap-6 py-10 md:grid-cols-[0.9fr_1.1fr] md:gap-12">
                   <div>
                     <p className="inline-block rounded-sm bg-navy px-2.5 py-1 text-sm font-semibold text-white">{s.tag}</p>
@@ -246,16 +197,29 @@ export default function Home() {
                   <div className="flex flex-col justify-between gap-6">
                     <ul className="space-y-3">
                       {s.points.map((p) => (
-                        <li key={p} className="flex gap-3 leading-relaxed">
+                        <li key={p.text} className="flex gap-3 leading-relaxed">
                           <span className="mt-[0.6em] h-2 w-2 shrink-0 bg-signal" aria-hidden />
-                          {p}
+                          {p.href ? (
+                            <Link href={p.href} className="font-semibold text-navy underline decoration-signal underline-offset-4 hover:text-ink">
+                              {p.text}
+                            </Link>
+                          ) : (
+                            p.text
+                          )}
                         </li>
                       ))}
                     </ul>
-                    <a href={s.cta.href} target="_blank" rel="noopener" className="btn-ghost self-start">
-                      {s.cta.schedule ? <BsCalendarCheck aria-hidden /> : <AiOutlineWhatsApp size={20} aria-hidden />}
-                      {s.cta.label}
-                    </a>
+                    <div className="flex flex-wrap items-center gap-4">
+                      <a href={s.cta.href} target="_blank" rel="noopener" className="btn-ghost">
+                        {s.cta.schedule ? <BsCalendarCheck aria-hidden /> : <AiOutlineWhatsApp size={20} aria-hidden />}
+                        {s.cta.label}
+                      </a>
+                      {s.page && (
+                        <Link href={`/${s.page}`} className="font-semibold text-navy underline decoration-signal underline-offset-4 hover:text-ink">
+                          Saiba mais
+                        </Link>
+                      )}
+                    </div>
                   </div>
                 </article>
               ))}

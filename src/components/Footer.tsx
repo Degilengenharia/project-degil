@@ -5,7 +5,7 @@ import { AiOutlineWhatsApp, AiOutlineMail } from "react-icons/ai"
 
 import logo from "@/assets/degil.png"
 import { SITE, whatsapp } from "@/lib/site"
-import { servicePages } from "@/lib/services"
+import { catalog, catalogHref } from "@/lib/catalog"
 
 export const Footer = () => {
   return (
@@ -43,10 +43,10 @@ export const Footer = () => {
         <div>
           <h2 className="font-semibold text-white">Serviços</h2>
           <ul className="mt-3 space-y-2">
-            {servicePages.map((p) => (
-              <li key={p.slug}>
-                <Link href={`/${p.slug}`} className="hover:text-white">
-                  {p.title.replace(/ em Porto Alegre.*$/, "")}
+            {catalog.map((c) => (
+              <li key={c.id}>
+                <Link href={catalogHref(c)} className="hover:text-white">
+                  {c.title}
                 </Link>
               </li>
             ))}

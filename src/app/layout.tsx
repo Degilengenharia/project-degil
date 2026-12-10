@@ -3,6 +3,7 @@ import './globals.css'
 import type { Metadata } from 'next'
 import { Footer } from '@/components/Footer'
 import { SITE } from '@/lib/site'
+import { catalog } from '@/lib/catalog'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -46,12 +47,10 @@ const jsonLd = {
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
     name: 'Serviços',
-    itemListElement: [
-      'Vistoria de entrada e saída',
-      'Engenharia diagnóstica',
-      'Inspeção predial',
-      'Regularização de residência e comércio',
-    ].map((name) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name } })),
+    itemListElement: catalog.map((c) => ({
+      '@type': 'Offer',
+      itemOffered: { '@type': 'Service', name: c.title, description: c.lead },
+    })),
   },
   sameAs: [SITE.facebook, SITE.googleProfile],
 }

@@ -110,8 +110,8 @@ export const servicePages: ServicePageData[] = [
     title: "Laudo de infiltração em Porto Alegre",
     metaTitle: "Laudo de infiltração e umidade em Porto Alegre | Degil Engenharia",
     metaDescription:
-      "Engenheiro civil encontra a origem da infiltração, mostra a gravidade e indica o conserto. Laudo com ART, aceito em acordos, seguros e processos.",
-    tag: "Com ART",
+      "Engenharia diagnóstica: engenheiro civil encontra a origem da infiltração, mostra a gravidade e indica o conserto. Laudo com ART, aceito em acordos, seguros e processos.",
+    tag: "Engenharia diagnóstica, com ART",
     lead:
       "Mancha, mofo, tinta descascando ou água pingando do teto. O laudo encontra de onde vem a água, mostra a gravidade e indica como resolver.",
     whenTitle: "Quando pedir o laudo",
