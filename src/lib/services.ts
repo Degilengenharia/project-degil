@@ -16,8 +16,8 @@ export type ServicePageData = {
 export const servicePages: ServicePageData[] = [
   {
     slug: "vistoria-de-apartamento-novo",
-    title: "Vistoria de apartamento novo em Porto Alegre",
-    metaTitle: "Vistoria de apartamento novo em Porto Alegre | Degil Engenharia",
+    title: "Vistoria de apartamento novo em Porto Alegre e região metropolitana",
+    metaTitle: "Vistoria de apartamento novo em Porto Alegre e região | Degil Engenharia",
     metaDescription:
       "Engenheiro civil acompanha a entrega das chaves e registra os defeitos antes de você assinar o termo de recebimento. Porto Alegre e região metropolitana.",
     tag: "Entrega das chaves",
@@ -33,7 +33,8 @@ export const servicePages: ServicePageData[] = [
     includes: [
       "Pisos, paredes e tetos: nível, prumo, fissuras e acabamento",
       "Portas e janelas: abertura, fechamento, vedação e ferragens",
-      "Tomadas, interruptores e quadro de luz testados",
+      "Tomadas e interruptores testados um a um",
+      "Quadro de luz: circuitos identificados, cada disjuntor desligando o circuito certo e teste do botão do DR",
       "Torneiras, ralos, descargas e caimento dos pisos molhados",
       "Sinais de umidade e infiltração",
       "Conferência com o memorial descritivo do contrato",

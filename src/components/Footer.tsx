@@ -46,7 +46,7 @@ export const Footer = () => {
             {servicePages.map((p) => (
               <li key={p.slug}>
                 <Link href={`/${p.slug}`} className="hover:text-white">
-                  {p.title.replace(/ em Porto Alegre$/, "")}
+                  {p.title.replace(/ em Porto Alegre.*$/, "")}
                 </Link>
               </li>
             ))}
