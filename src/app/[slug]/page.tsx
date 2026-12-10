@@ -69,6 +69,7 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
             <a href={whatsapp(page.cta.message)} target="_blank" rel="noopener" className="btn-signal mt-8">
               <AiOutlineWhatsApp size={20} aria-hidden /> {page.cta.label}
             </a>
+            <p className="mt-4 text-white/75">Conte o seu caso: a primeira análise é gratuita e sem compromisso.</p>
           </div>
         </section>
 
@@ -110,12 +111,18 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
                 </div>
               ))}
             </div>
-            <p className="mt-10 text-steel">
+            <div className="mt-12 rounded-md bg-navy p-8 text-white">
+              <h2 className="display text-3xl">Conte o seu caso</h2>
+              <p className="mt-3 text-lg leading-relaxed text-white/80">
+                Mande fotos e uma descrição pelo WhatsApp. A primeira análise é gratuita e sem compromisso: dizemos o que o seu caso precisa e quanto custa.
+              </p>
+              <a href={whatsapp(page.cta.message)} target="_blank" rel="noopener" className="btn-signal mt-6">
+                <AiOutlineWhatsApp size={20} aria-hidden /> {page.cta.label}
+              </a>
+            </div>
+            <p className="mt-8 text-steel">
               Responsável técnico: {SITE.engineer}, engenheiro civil, {SITE.crea}. Atendemos {SITE.cities.join(", ")}.
             </p>
-            <a href={whatsapp(page.cta.message)} target="_blank" rel="noopener" className="btn-ghost mt-6">
-              <AiOutlineWhatsApp size={20} aria-hidden /> {page.cta.label}
-            </a>
           </div>
         </section>
       </main>
