@@ -1,0 +1,197 @@
+export type ServicePageData = {
+  slug: string
+  title: string
+  metaTitle: string
+  metaDescription: string
+  tag: string
+  lead: string
+  whenTitle: string
+  when: string[]
+  includesTitle: string
+  includes: string[]
+  faq: { q: string; a: string }[]
+  cta: { label: string; message: string }
+}
+
+export const servicePages: ServicePageData[] = [
+  {
+    slug: "vistoria-de-apartamento-novo",
+    title: "Vistoria de apartamento novo em Porto Alegre",
+    metaTitle: "Vistoria de apartamento novo em Porto Alegre | Degil Engenharia",
+    metaDescription:
+      "Engenheiro civil acompanha a entrega das chaves e registra os defeitos antes de você assinar o termo de recebimento. Porto Alegre e região metropolitana.",
+    tag: "Entrega das chaves",
+    lead:
+      "Antes de assinar o termo de recebimento, um engenheiro civil percorre o apartamento com você e registra tudo o que a construtora precisa corrigir.",
+    whenTitle: "Quando contratar",
+    when: [
+      "Vai receber as chaves de um imóvel comprado na planta",
+      "A construtora marcou a vistoria de entrega",
+      "Já recebeu o imóvel e apareceram defeitos dentro da garantia",
+    ],
+    includesTitle: "O que a vistoria verifica",
+    includes: [
+      "Pisos, paredes e tetos: nível, prumo, fissuras e acabamento",
+      "Portas e janelas: abertura, fechamento, vedação e ferragens",
+      "Tomadas, interruptores e quadro de luz testados",
+      "Torneiras, ralos, descargas e caimento dos pisos molhados",
+      "Sinais de umidade e infiltração",
+      "Conferência com o memorial descritivo do contrato",
+      "Relatório com fotos de cada pendência, para entregar à construtora",
+    ],
+    faq: [
+      {
+        q: "Quando devo marcar a vistoria?",
+        a: "Assim que a construtora informar a data da vistoria de entrega. Separe o memorial descritivo do contrato para levar no dia.",
+      },
+      {
+        q: "O que acontece se a vistoria encontrar defeitos?",
+        a: "As pendências ficam registradas no termo de vistoria e a construtora faz os reparos. Não assine o recebimento sem registrar o que foi encontrado.",
+      },
+      {
+        q: "Quanto custa?",
+        a: "Depende da metragem e do tipo de imóvel. Mande esses dados no WhatsApp e respondemos com o valor.",
+      },
+    ],
+    cta: {
+      label: "Agendar vistoria de entrega",
+      message: "Olá! Vim pelo site e vou receber um apartamento novo. Quero uma vistoria de entrega das chaves.",
+    },
+  },
+  {
+    slug: "regularizacao-de-imovel",
+    title: "Regularização de imóvel em Porto Alegre",
+    metaTitle: "Regularização de imóvel, habite-se e averbação em Porto Alegre | Degil Engenharia",
+    metaDescription:
+      "Obra sem aprovação, habite-se e averbação da construção na matrícula, com ART. Porto Alegre e região metropolitana.",
+    tag: "Com ART",
+    lead:
+      "Construção que não está na matrícula impede financiamento e trava venda e inventário. A Degil cuida da regularização na prefeitura e no registro de imóveis.",
+    whenTitle: "Quando você precisa",
+    when: [
+      "Construiu ou ampliou sem aprovação da prefeitura",
+      "Precisa do habite-se",
+      "A construção não está averbada na matrícula",
+      "Vai vender, financiar ou fazer inventário",
+      "Quer desmembrar ou unificar lotes",
+      "O comércio precisa da documentação do ponto",
+    ],
+    includesTitle: "O que a Degil faz",
+    includes: [
+      "Análise da situação do imóvel na prefeitura e no registro",
+      "Levantamento e projeto da construção existente",
+      "Aprovação da obra na prefeitura",
+      "Habite-se e averbação da construção na matrícula",
+      "Desdobro e unificação de lotes",
+      "ART do engenheiro responsável",
+    ],
+    faq: [
+      {
+        q: "Quanto tempo leva?",
+        a: "Depende da prefeitura e do que falta regularizar. Depois da análise do imóvel, passamos uma estimativa de prazo.",
+      },
+      {
+        q: "Quais cidades vocês atendem?",
+        a: "Porto Alegre, Canoas, Esteio, Cachoeirinha, Gravataí, Alvorada e Viamão. Para outras cidades, consulte pelo WhatsApp.",
+      },
+      {
+        q: "Quanto custa?",
+        a: "Depende da área construída e do que precisa ser feito. Mande a matrícula ou o endereço no WhatsApp para uma primeira análise.",
+      },
+    ],
+    cta: {
+      label: "Consultar meu imóvel",
+      message: "Olá! Vim pelo site e quero regularizar um imóvel.",
+    },
+  },
+  {
+    slug: "laudo-de-infiltracao",
+    title: "Laudo de infiltração em Porto Alegre",
+    metaTitle: "Laudo de infiltração e umidade em Porto Alegre | Degil Engenharia",
+    metaDescription:
+      "Engenheiro civil encontra a origem da infiltração, mostra a gravidade e indica o conserto. Laudo com ART, aceito em acordos, seguros e processos.",
+    tag: "Com ART",
+    lead:
+      "Mancha, mofo, tinta descascando ou água pingando do teto. O laudo encontra de onde vem a água, mostra a gravidade e indica como resolver.",
+    whenTitle: "Quando pedir o laudo",
+    when: [
+      "A infiltração vem do apartamento de cima",
+      "Entra água pela parede, pela janela ou pela laje",
+      "O mofo volta mesmo depois de pintar",
+      "Há discussão com vizinho, condomínio ou construtora sobre quem paga",
+      "O caso vai para o seguro ou para processo",
+    ],
+    includesTitle: "O que o laudo traz",
+    includes: [
+      "Inspeção no local, com medições e instrumentos",
+      "Origem provável da água",
+      "Gravidade do problema e riscos",
+      "Solução recomendada para o conserto",
+      "Laudo assinado por engenheiro civil, com ART",
+    ],
+    faq: [
+      {
+        q: "Quem paga a infiltração que vem do vizinho de cima?",
+        a: "Normalmente, quem é responsável pelo ponto de onde a água sai. Por isso o laudo começa encontrando a origem: é ela que resolve a discussão.",
+      },
+      {
+        q: "O laudo serve para processo ou seguro?",
+        a: "Sim. O laudo é assinado por engenheiro civil, com ART, e pode ser usado em acordos, seguros e processos.",
+      },
+      {
+        q: "Quanto custa?",
+        a: "Depende do tamanho do problema e do imóvel. Mande fotos da infiltração no WhatsApp para um orçamento.",
+      },
+    ],
+    cta: {
+      label: "Mandar fotos da infiltração",
+      message: "Olá! Vim pelo site e tenho um problema de infiltração. Posso mandar fotos?",
+    },
+  },
+  {
+    slug: "art-de-reforma",
+    title: "ART e plano de reforma de apartamento",
+    metaTitle: "ART e plano de reforma de apartamento (NBR 16280) em Porto Alegre | Degil Engenharia",
+    metaDescription:
+      "Plano de reforma e ART para entregar ao síndico antes da obra, conforme a NBR 16280. Porto Alegre e região metropolitana.",
+    tag: "NBR 16280",
+    lead:
+      "Antes de reformar o apartamento, o condomínio pede o plano de reforma assinado por engenheiro ou arquiteto. A Degil prepara o plano e emite a ART.",
+    whenTitle: "Quando você precisa",
+    when: [
+      "Vai derrubar ou abrir uma parede",
+      "Vai trocar piso ou revestimento, ou mexer na parte hidráulica ou elétrica",
+      "O síndico pediu a ART ou o plano de reforma",
+      "O condomínio parou a obra por falta de documento",
+    ],
+    includesTitle: "O que a Degil faz",
+    includes: [
+      "Visita ao apartamento para entender a obra",
+      "Plano de reforma conforme a NBR 16280",
+      "ART do engenheiro responsável",
+      "Orientação sobre o que não pode ser mexido na estrutura do prédio",
+    ],
+    faq: [
+      {
+        q: "Toda reforma precisa de plano e ART?",
+        a: "A NBR 16280 pede plano de reforma feito por profissional habilitado, entregue ao síndico antes da obra. Pequenos reparos de manutenção normalmente ficam de fora. Na dúvida, o regulamento do condomínio diz o que ele exige.",
+      },
+      {
+        q: "Em quanto tempo fica pronto?",
+        a: "Depende do tamanho da reforma. Combinamos o prazo depois da visita.",
+      },
+      {
+        q: "Quanto custa?",
+        a: "Depende do que será feito na reforma. Conte a obra no WhatsApp e respondemos com o valor.",
+      },
+    ],
+    cta: {
+      label: "Pedir ART da reforma",
+      message: "Olá! Vim pelo site e preciso de ART e plano de reforma para o meu apartamento.",
+    },
+  },
+]
+
+export function getServicePage(slug: string) {
+  return servicePages.find((s) => s.slug === slug)
+}
