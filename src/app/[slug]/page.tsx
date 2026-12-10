@@ -26,6 +26,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
       siteName: SITE.name,
       locale: "pt_BR",
       type: "website",
+      images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "Degil Engenharia" }],
     },
   }
 }
