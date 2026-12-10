@@ -110,7 +110,7 @@ const faq = [
   },
   {
     q: "A primeira conversa tem custo?",
-    a: "Não. Conte o seu caso pelo WhatsApp: a primeira análise é gratuita e sem compromisso. Dizemos qual serviço resolve e quanto custa.",
+    a: "Não. Mande fotos, vídeos e um relato do caso pelo WhatsApp: a primeira análise é gratuita e sem compromisso. Com esse material, dizemos qual serviço resolve e quanto custa.",
   },
   {
     q: "Em quanto tempo recebo o laudo?",
@@ -177,7 +177,7 @@ export default function Home() {
                   <AiOutlineWhatsApp size={20} aria-hidden /> Falar no WhatsApp
                 </a>
               </div>
-              <p className="mt-4 text-white/75">A primeira análise do seu caso é gratuita e sem compromisso.</p>
+              <p className="mt-4 text-white/75">Mande fotos, vídeos e um relato pelo WhatsApp: a primeira análise do seu caso é gratuita e sem compromisso.</p>
               <a
                 href={SITE.googleProfile}
                 target="_blank"
@@ -357,7 +357,7 @@ export default function Home() {
             <div className="max-w-2xl">
               <h2 className="display text-4xl sm:text-5xl">Não achou o seu caso?</h2>
               <p className="mt-4 text-lg leading-relaxed text-white/80">
-                Conte o que está acontecendo. A primeira análise é gratuita e sem compromisso: dizemos se é caso de vistoria, de laudo ou de outro profissional.
+                Mande fotos, vídeos e um relato do que está acontecendo. A primeira análise é gratuita e sem compromisso: dizemos se é caso de vistoria, de laudo ou de outro profissional.
               </p>
             </div>
             <a

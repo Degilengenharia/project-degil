@@ -97,7 +97,7 @@ export const servicePages: ServicePageData[] = [
       },
       {
         q: "Quanto custa?",
-        a: "Depende da área construída e do que precisa ser feito. Mande a matrícula ou o endereço no WhatsApp para uma primeira análise, gratuita e sem compromisso.",
+        a: "Depende da área construída e do que precisa ser feito. Mande a matrícula, o endereço e fotos da construção no WhatsApp para uma primeira análise, gratuita e sem compromisso.",
       },
     ],
     cta: {
@@ -141,12 +141,12 @@ export const servicePages: ServicePageData[] = [
       },
       {
         q: "Quanto custa?",
-        a: "Depende do tamanho do problema e do imóvel. Mande fotos da infiltração no WhatsApp. A primeira análise é gratuita e sem compromisso.",
+        a: "Depende do tamanho do problema e do imóvel. Mande fotos, vídeos e um relato da infiltração no WhatsApp. A primeira análise é gratuita e sem compromisso.",
       },
     ],
     cta: {
       label: "Mandar fotos da infiltração",
-      message: "Olá! Vim pelo site e tenho um problema de infiltração. Posso mandar fotos?",
+      message: "Olá! Vim pelo site e tenho um problema de infiltração. Vou mandar fotos, vídeos e contar o que está acontecendo.",
     },
   },
   {
@@ -183,7 +183,7 @@ export const servicePages: ServicePageData[] = [
       },
       {
         q: "Quanto custa?",
-        a: "Depende do que será feito na reforma. Conte a obra no WhatsApp e respondemos com o valor. A primeira análise do caso é gratuita e sem compromisso.",
+        a: "Depende do que será feito na reforma. Mande fotos do apartamento e conte a obra no WhatsApp para respondermos com o valor. A primeira análise do caso é gratuita e sem compromisso.",
       },
     ],
     cta: {
