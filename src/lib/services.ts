@@ -11,6 +11,7 @@ export type ServicePageData = {
   includes: string[]
   faq: { q: string; a: string }[]
   cta: { label: string; message: string }
+  related?: { label: string; href: string }[]
 }
 
 export const servicePages: ServicePageData[] = [
@@ -148,6 +149,7 @@ export const servicePages: ServicePageData[] = [
       label: "Mandar fotos da infiltração",
       message: "Olá! Vim pelo site e tenho um problema de infiltração. Vou mandar fotos, vídeos e contar o que está acontecendo.",
     },
+    related: [{ label: "Engenharia diagnóstica: rachaduras, estrutura e defeitos de construção", href: "/engenharia-diagnostica" }],
   },
   {
     slug: "art-de-reforma",
@@ -277,6 +279,95 @@ export const servicePages: ServicePageData[] = [
     cta: {
       label: "Consultar meu PPCI",
       message: "Olá! Vim pelo site e preciso de PPCI. Vou mandar o endereço, a área e fotos do imóvel.",
+    },
+  },
+  {
+    slug: "engenharia-diagnostica",
+    title: "Engenharia diagnóstica em Porto Alegre",
+    metaTitle: "Engenharia diagnóstica e laudo estrutural em Porto Alegre | Degil Engenharia",
+    metaDescription:
+      "Laudo de rachaduras, fissuras, problemas na estrutura e defeitos de construção, e laudo cautelar de vizinhança. Engenheiro civil, com ART. Porto Alegre e região metropolitana.",
+    tag: "Engenharia diagnóstica",
+    lead:
+      "Rachadura que aumenta, piso que cedeu, defeito que apareceu depois da entrega. O laudo explica a causa, mostra o quanto é grave e indica como resolver.",
+    whenTitle: "Quando pedir o laudo",
+    when: [
+      "Apareceram rachaduras ou fissuras nas paredes, no teto ou no piso",
+      "Desconfia de problema na estrutura: viga, pilar, laje ou fundação",
+      "O imóvel novo apresentou defeitos de construção",
+      "Há discussão com construtora, condomínio ou vizinho sobre quem é o responsável",
+      "Vai começar uma obra ao lado e você quer registrar o estado do seu imóvel antes (laudo cautelar)",
+      "O caso vai para o seguro ou para processo",
+    ],
+    includesTitle: "O que o laudo traz",
+    includes: [
+      "Inspeção no local, com medições e registro fotográfico",
+      "Causa provável de cada problema",
+      "Grau de risco e o que precisa ser feito primeiro",
+      "Solução recomendada para o conserto",
+      "Laudo assinado por engenheiro civil, com ART, aceito em acordos, seguros e processos",
+    ],
+    faq: [
+      {
+        q: "Toda rachadura é perigosa?",
+        a: "Não. Muitas são só no revestimento. As que aumentam com o tempo, atravessam a parede ou aparecem junto de portas que emperram precisam de avaliação. O laudo diz qual é o seu caso.",
+      },
+      {
+        q: "O que é o laudo cautelar de vizinhança?",
+        a: "É o registro do estado dos imóveis vizinhos antes de uma obra começar. Se aparecer um dano depois, fica claro o que já existia e o que a obra causou. Serve para o vizinho e para a construtora.",
+      },
+      {
+        q: "Quanto custa?",
+        a: "Depende do problema e do tamanho do imóvel. Mande fotos, vídeos e um relato no WhatsApp. A primeira análise é gratuita e sem compromisso.",
+      },
+    ],
+    cta: {
+      label: "Descrever meu problema",
+      message: "Olá! Vim pelo site e preciso de um laudo de engenharia diagnóstica. Vou mandar fotos, vídeos e contar o que está acontecendo.",
+    },
+    related: [{ label: "Laudo de infiltração e umidade", href: "/laudo-de-infiltracao" }],
+  },
+  {
+    slug: "avaliacao-de-imovel",
+    title: "Avaliação de imóvel em Porto Alegre",
+    metaTitle: "Avaliação de imóvel com laudo técnico em Porto Alegre | Degil Engenharia",
+    metaDescription:
+      "Laudo de avaliação de imóvel conforme a NBR 14653, com ART, para inventário, partilha, venda ou garantia. Porto Alegre e região metropolitana.",
+    tag: "Regularização e avaliação",
+    lead:
+      "O valor de mercado do imóvel em um laudo técnico assinado por engenheiro civil, para decidir com segurança e comprovar o valor quando alguém questionar.",
+    whenTitle: "Quando você precisa",
+    when: [
+      "Inventário ou partilha de bens",
+      "Separação ou divórcio com imóvel envolvido",
+      "Vai vender ou comprar e quer saber o valor justo",
+      "O banco ou um processo pediu um laudo de avaliação",
+      "Quer contestar o valor usado em um imposto ou em uma cobrança",
+    ],
+    includesTitle: "O que a Degil faz",
+    includes: [
+      "Vistoria do imóvel",
+      "Pesquisa de imóveis comparáveis na região",
+      "Cálculo do valor de mercado conforme a NBR 14653",
+      "Laudo de avaliação assinado por engenheiro civil, com ART",
+    ],
+    faq: [
+      {
+        q: "Qual a diferença entre o laudo e a avaliação do corretor?",
+        a: "A opinião de valor do corretor serve para anunciar o imóvel. O laudo de avaliação segue a NBR 14653, tem ART do engenheiro e é o documento técnico usado em inventários, processos e bancos.",
+      },
+      {
+        q: "Quanto tempo leva?",
+        a: "Depende do tipo de imóvel e da documentação. Combinamos o prazo depois da primeira análise.",
+      },
+      {
+        q: "Quanto custa?",
+        a: "Depende do tipo, do tamanho e da finalidade da avaliação. Mande o endereço, a matrícula se tiver e fotos do imóvel no WhatsApp. A primeira análise é gratuita e sem compromisso.",
+      },
+    ],
+    cta: {
+      label: "Pedir avaliação",
+      message: "Olá! Vim pelo site e preciso de uma avaliação de imóvel. Vou mandar o endereço e fotos.",
     },
   },
 ]

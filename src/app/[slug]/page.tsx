@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import Link from "next/link"
 import { notFound } from "next/navigation"
 import { AiOutlineWhatsApp } from "react-icons/ai"
 
@@ -120,6 +121,16 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
                 <AiOutlineWhatsApp size={20} aria-hidden /> {page.cta.label}
               </a>
             </div>
+            {page.related && (
+              <p className="mt-8 text-steel">
+                Veja também:{" "}
+                {page.related.map((r) => (
+                  <Link key={r.href} href={r.href} className="font-semibold text-navy underline decoration-signal underline-offset-4">
+                    {r.label}
+                  </Link>
+                ))}
+              </p>
+            )}
             <p className="mt-8 text-steel">
               Responsável técnico: {SITE.engineer}, engenheiro civil, {SITE.crea}. Atendemos {SITE.cities.join(", ")}.
             </p>
