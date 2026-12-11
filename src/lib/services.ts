@@ -20,7 +20,7 @@ export const servicePages: ServicePageData[] = [
     metaTitle: "Vistoria de apartamento novo em Porto Alegre e região | Degil Engenharia",
     metaDescription:
       "Engenheiro civil acompanha a entrega das chaves e registra os defeitos antes de você assinar o termo de recebimento. Porto Alegre e região metropolitana.",
-    tag: "Entrega das chaves",
+    tag: "Vistorias de imóvel",
     lead:
       "Antes de assinar o termo de recebimento, um engenheiro civil percorre o apartamento com você e registra tudo o que a construtora precisa corrigir.",
     whenTitle: "Quando contratar",
@@ -65,7 +65,7 @@ export const servicePages: ServicePageData[] = [
     metaTitle: "Regularização de imóvel, habite-se e averbação em Porto Alegre | Degil Engenharia",
     metaDescription:
       "Obra sem aprovação, habite-se e averbação da construção na matrícula, com ART. Porto Alegre e região metropolitana.",
-    tag: "Com ART",
+    tag: "Regularização e avaliação",
     lead:
       "Construção que não está na matrícula impede financiamento e trava venda e inventário. A Degil cuida da regularização na prefeitura e no registro de imóveis.",
     whenTitle: "Quando você precisa",
@@ -111,7 +111,7 @@ export const servicePages: ServicePageData[] = [
     metaTitle: "Laudo de infiltração e umidade em Porto Alegre | Degil Engenharia",
     metaDescription:
       "Engenharia diagnóstica: engenheiro civil encontra a origem da infiltração, mostra a gravidade e indica o conserto. Laudo com ART, aceito em acordos, seguros e processos.",
-    tag: "Engenharia diagnóstica, com ART",
+    tag: "Engenharia diagnóstica",
     lead:
       "Mancha, mofo, tinta descascando ou água pingando do teto. O laudo encontra de onde vem a água, mostra a gravidade e indica como resolver.",
     whenTitle: "Quando pedir o laudo",
@@ -155,7 +155,7 @@ export const servicePages: ServicePageData[] = [
     metaTitle: "ART e plano de reforma de apartamento (NBR 16280) em Porto Alegre | Degil Engenharia",
     metaDescription:
       "Plano de reforma e ART para entregar ao síndico antes da obra, conforme a NBR 16280. Porto Alegre e região metropolitana.",
-    tag: "NBR 16280",
+    tag: "Condomínios e reformas",
     lead:
       "Antes de reformar o apartamento, o condomínio pede o plano de reforma assinado por engenheiro ou arquiteto. A Degil prepara o plano e emite a ART.",
     whenTitle: "Quando você precisa",

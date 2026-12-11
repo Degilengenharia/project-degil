@@ -20,9 +20,8 @@ const situations = [
     items: [
       { q: "Infiltração, mofo ou umidade", a: "Laudo que encontra a origem e indica o conserto" },
       { q: "Rachaduras ou fissuras", a: "Avaliação da causa e da gravidade" },
-      { q: "Problema com construtora, condomínio ou vizinho", a: "Prova técnica para negociar com segurança" },
+      { q: "Problema com construtora, condomínio ou vizinho", a: "Prova técnica para negociar ou para o processo" },
       { q: "Vai ter obra ao lado", a: "Laudo cautelar de vizinhança" },
-      { q: "O caso já virou processo", a: "Laudo técnico para instruir a ação" },
     ],
   },
   {
@@ -30,11 +29,9 @@ const situations = [
     items: [
       { q: "Vai receber um apartamento novo", a: "Vistoria de entrega das chaves" },
       { q: "Vai reformar o apartamento", a: "ART e plano de reforma para o síndico" },
-      { q: "Construiu ou ampliou sem aprovação", a: "Regularização da obra na prefeitura" },
-      { q: "Vai vender, financiar ou fazer inventário", a: "Construção averbada na matrícula" },
-      { q: "O condomínio precisa da inspeção predial", a: "Inspeção predial e laudo de marquise" },
-      { q: "O prédio ou o comércio precisa do alvará dos Bombeiros", a: "PPCI e renovação do alvará" },
-      { q: "Inventário, partilha ou venda", a: "Avaliação do imóvel com laudo" },
+      { q: "Construiu sem aprovação ou vai vender e financiar", a: "Regularização e averbação na matrícula" },
+      { q: "Inventário ou partilha", a: "Avaliação do imóvel com laudo" },
+      { q: "O condomínio precisa de inspeção ou do alvará dos Bombeiros", a: "Inspeção predial e PPCI" },
     ],
   },
 ]
