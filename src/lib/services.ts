@@ -191,6 +191,94 @@ export const servicePages: ServicePageData[] = [
       message: "Olá! Vim pelo site e preciso de ART e plano de reforma para o meu apartamento.",
     },
   },
+  {
+    slug: "inspecao-predial",
+    title: "Inspeção predial em Porto Alegre",
+    metaTitle: "Inspeção predial e laudo de marquise em Porto Alegre | Degil Engenharia",
+    metaDescription:
+      "Laudo Técnico de Inspeção Predial (LTIP) exigido pela Lei Complementar 806/2016, conforme a NBR 16747, e laudo de marquise e sacada. Com ART.",
+    tag: "Condomínios e reformas",
+    lead:
+      "Prédios com mais de cinco anos de Carta de Habitação precisam apresentar à prefeitura o Laudo Técnico de Inspeção Predial. A Degil inspeciona o prédio, faz o laudo e entrega ao síndico um plano de ação.",
+    whenTitle: "Quando o condomínio precisa",
+    when: [
+      "O prédio tem mais de cinco anos de Carta de Habitação",
+      "A prefeitura cobrou o laudo de inspeção predial ou o de marquise",
+      "O condomínio quer planejar a manutenção e a previsão de gastos",
+      "Entrou síndico ou administradora nova e é preciso saber o estado do prédio",
+      "Apareceu reboco solto na fachada, infiltração na cobertura ou fissuras na estrutura",
+    ],
+    includesTitle: "O que a Degil faz",
+    includes: [
+      "Inspeção da estrutura, da fachada, da cobertura, dos revestimentos e das instalações, conforme a NBR 16747",
+      "Problemas classificados por grau de risco e prioridade",
+      "Plano de ação para levar à assembleia",
+      "Laudo Técnico de Inspeção Predial no modelo da prefeitura, com ART",
+      "Laudo de estabilidade de marquise e sacada",
+    ],
+    faq: [
+      {
+        q: "Todo prédio precisa do laudo?",
+        a: "A Lei Complementar 806/2016 exige o laudo das edificações com mais de cinco anos contados da Carta de Habitação, com algumas exceções previstas na lei. Mande o endereço no WhatsApp e confirmamos se o seu prédio se enquadra.",
+      },
+      {
+        q: "O que acontece se o condomínio não apresentar?",
+        a: "A prefeitura pode multar, com valor calculado pela área construída do prédio.",
+      },
+      {
+        q: "Quanto custa?",
+        a: "Depende do tamanho do prédio e do que precisa ser inspecionado. Mande o endereço, o número de pavimentos e fotos da fachada no WhatsApp. A primeira análise é gratuita e sem compromisso.",
+      },
+    ],
+    cta: {
+      label: "Pedir proposta para o condomínio",
+      message: "Olá! Vim pelo site e gostaria de uma proposta de inspeção predial para um condomínio. Vou mandar o endereço e fotos do prédio.",
+    },
+  },
+  {
+    slug: "ppci",
+    title: "PPCI em Porto Alegre e região metropolitana",
+    metaTitle: "PPCI e alvará dos Bombeiros (APPCI) em Porto Alegre | Degil Engenharia",
+    metaDescription:
+      "Plano de Prevenção e Proteção Contra Incêndio para tirar ou renovar o APPCI no Corpo de Bombeiros do RS. Prédios, condomínios e comércios, com ART.",
+    tag: "Condomínios e reformas",
+    lead:
+      "No Rio Grande do Sul, prédios e comércios precisam do Alvará de Prevenção e Proteção Contra Incêndio (APPCI), emitido pelo Corpo de Bombeiros. A Degil faz o plano, acompanha a análise e orienta até a vistoria.",
+    whenTitle: "Quando você precisa",
+    when: [
+      "Vai abrir um comércio ou mudar a atividade do imóvel",
+      "O alvará dos Bombeiros venceu ou está para vencer",
+      "O prédio ainda tem PPCI antigo e precisa se adequar à Lei Complementar 14.376/2013",
+      "A prefeitura pediu o APPCI para liberar o alvará de funcionamento",
+      "Os Bombeiros notificaram o prédio ou o comércio",
+    ],
+    includesTitle: "O que a Degil faz",
+    includes: [
+      "Levantamento da edificação e enquadramento: PPCI, PSPCI ou CLCB",
+      "Projeto das medidas de segurança contra incêndio",
+      "Protocolo e acompanhamento no sistema on-line dos Bombeiros (SOL-CBMRS)",
+      "Orientação para a instalação das medidas e para a vistoria",
+      "ART do engenheiro responsável",
+    ],
+    faq: [
+      {
+        q: "Qual a diferença entre PPCI, PSPCI e CLCB?",
+        a: "Depende do tamanho e do risco da edificação. Imóveis de baixa complexidade são licenciados pelo CLCB ou pelo PSPCI, que são mais simples. Os demais precisam do PPCI completo. Na primeira análise dizemos em qual o seu imóvel se enquadra.",
+      },
+      {
+        q: "Preciso do APPCI para o alvará de funcionamento?",
+        a: "Sim. A prefeitura só libera o funcionamento com o APPCI ou o CLCB emitido pelos Bombeiros.",
+      },
+      {
+        q: "Quanto custa?",
+        a: "Depende da área, da atividade e do risco da edificação. Mande o endereço, a área aproximada, o que funciona no imóvel e fotos no WhatsApp. A primeira análise é gratuita e sem compromisso.",
+      },
+    ],
+    cta: {
+      label: "Consultar meu PPCI",
+      message: "Olá! Vim pelo site e preciso de PPCI. Vou mandar o endereço, a área e fotos do imóvel.",
+    },
+  },
 ]
 
 export function getServicePage(slug: string) {

@@ -45,8 +45,8 @@ export const catalog: CatalogItem[] = [
     tag: "Com ART",
     lead: "O que a lei, os Bombeiros e o síndico exigem do prédio e de quem vai reformar o apartamento.",
     points: [
-      { text: "Inspeção predial conforme a NBR 16747 e laudo de marquise e sacada" },
-      { text: "PPCI e renovação do alvará dos Bombeiros" },
+      { text: "Inspeção predial conforme a NBR 16747 e laudo de marquise e sacada", href: "/inspecao-predial" },
+      { text: "PPCI e renovação do alvará dos Bombeiros", href: "/ppci" },
       { text: "ART e plano de reforma de apartamento (NBR 16280)", href: "/art-de-reforma" },
     ],
     cta: { label: "Pedir proposta", href: whatsapp("Olá! Vim pelo site e gostaria de uma proposta para o condomínio ou para uma reforma.") },
