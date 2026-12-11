@@ -6,10 +6,10 @@
 - Vistoria de locação (entrada, saída e revistoria): fotos e vídeos de todos os ambientes, teste de portas, janelas, armários e itens elétricos e hidráulicos, saída comparada com a entrada. Laudo em até 24h. Não leva ART.
 - Vistoria de apartamento novo: acompanhamento da entrega das chaves pela construtora, com relatório das pendências. https://degil.com.br/vistoria-de-apartamento-novo
 - Engenharia diagnóstica: causa, gravidade e solução para infiltração, umidade, mofo, rachaduras, problemas na estrutura e defeitos de construção; laudo cautelar de vizinhança. Com ART. Laudo de infiltração: https://degil.com.br/laudo-de-infiltracao
-- Inspeção predial para condomínios, conforme a NBR 16747, e laudo de marquise e sacada. Com ART.
+- Inspeção predial para condomínios, conforme a NBR 16747, e laudo de marquise e sacada. Com ART. https://degil.com.br/inspecao-predial
 - Regularização de imóvel: aprovação da obra, habite-se, averbação na matrícula, desdobro e unificação de lotes. Com ART. https://degil.com.br/regularizacao-de-imovel
 - ART e plano de reforma de apartamento, conforme a NBR 16280. https://degil.com.br/art-de-reforma
-- PPCI: plano de prevenção e proteção contra incêndio e renovação do alvará junto ao Corpo de Bombeiros. Com ART.
+- PPCI: plano de prevenção e proteção contra incêndio e renovação do alvará junto ao Corpo de Bombeiros. Com ART. https://degil.com.br/ppci
 - Avaliação de imóvel com laudo conforme a NBR 14653, para inventário, partilha, venda ou garantia. Com ART.
 
 ## Para quem
