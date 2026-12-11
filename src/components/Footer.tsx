@@ -5,11 +5,12 @@ import { AiOutlineWhatsApp, AiOutlineMail } from "react-icons/ai"
 
 import logo from "@/assets/degil.png"
 import { SITE, whatsapp } from "@/lib/site"
+import { catalog, catalogHref } from "@/lib/catalog"
 
 export const Footer = () => {
   return (
     <footer className="mt-auto bg-ink text-white/80">
-      <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-[1.2fr_1fr_1fr]">
+      <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-2 lg:grid-cols-[1.2fr_1fr_1fr_1fr]">
         <div>
           <Image src={logo} width={150} height={75} alt="Degil Engenharia" />
           <p className="mt-4 max-w-xs leading-relaxed">
@@ -37,6 +38,19 @@ export const Footer = () => {
             </li>
           </ul>
           <p className="mt-4 text-sm leading-relaxed">{SITE.hours}</p>
+        </div>
+
+        <div>
+          <h2 className="font-semibold text-white">Serviços</h2>
+          <ul className="mt-3 space-y-2">
+            {catalog.map((c) => (
+              <li key={c.id}>
+                <Link href={catalogHref(c)} className="hover:text-white">
+                  {c.title}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
 
         <div>
