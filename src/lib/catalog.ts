@@ -32,7 +32,7 @@ export const catalog: CatalogItem[] = [
     lead: "Para quando algo não vai bem no imóvel e você precisa saber por quê, o quanto é grave e como resolver.",
     points: [
       { text: "Infiltração, umidade e mofo", href: "/laudo-de-infiltracao" },
-      { text: "Rachaduras, fissuras e problemas na estrutura" },
+      { text: "Rachaduras, fissuras e problemas na estrutura", href: "/engenharia-diagnostica" },
       { text: "Defeitos de construção e discussões com construtora, condomínio ou vizinho" },
       { text: "Laudo cautelar de vizinhança, antes de uma obra ao lado" },
       { text: "Laudo aceito em acordos, seguros e processos" },
@@ -59,7 +59,7 @@ export const catalog: CatalogItem[] = [
     points: [
       { text: "Aprovação da obra, habite-se e averbação na matrícula", href: "/regularizacao-de-imovel" },
       { text: "Desdobro, unificação de lotes e documentação para comércios" },
-      { text: "Avaliação de imóvel para inventário, partilha ou venda (NBR 14653)" },
+      { text: "Avaliação de imóvel para inventário, partilha ou venda (NBR 14653)", href: "/avaliacao-de-imovel" },
     ],
     cta: { label: "Consultar meu imóvel", href: whatsapp("Olá! Vim pelo site e quero regularizar ou avaliar um imóvel.") },
   },
