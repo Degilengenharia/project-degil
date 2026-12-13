@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import { notFound } from "next/navigation"
 import { AiOutlineWhatsApp } from "react-icons/ai"
+import { BsCalendarCheck } from "react-icons/bs"
 
 import { Header } from "@/components/Header"
 import { SITE, whatsapp } from "@/lib/site"
@@ -67,10 +68,26 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
             <p className="inline-block rounded-sm bg-signal px-2.5 py-1 text-sm font-semibold text-ink">{page.tag}</p>
             <h1 className="display mt-5 text-[2.5rem] sm:text-6xl">{page.title}</h1>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/80">{page.lead}</p>
-            <a href={whatsapp(page.cta.message)} target="_blank" rel="noopener" className="btn-signal mt-8">
-              <AiOutlineWhatsApp size={20} aria-hidden /> {page.cta.label}
-            </a>
-            <p className="mt-4 text-white/75">Mande fotos, vídeos e um relato do caso pelo WhatsApp. A primeira análise é gratuita e sem compromisso.</p>
+            {page.cta.schedule ? (
+              <>
+                <div className="mt-8 flex flex-wrap gap-3">
+                  <a href={SITE.scheduleUrl} target="_blank" rel="noopener" className="btn-signal">
+                    <BsCalendarCheck aria-hidden /> {page.cta.label}
+                  </a>
+                  <a href={whatsapp(page.cta.message)} target="_blank" rel="noopener" className="btn-light">
+                    <AiOutlineWhatsApp size={20} aria-hidden /> Falar no WhatsApp
+                  </a>
+                </div>
+                <p className="mt-4 text-white/75">Agendamento on-line em poucos minutos. Laudo pronto em até 24 horas.</p>
+              </>
+            ) : (
+              <>
+                <a href={whatsapp(page.cta.message)} target="_blank" rel="noopener" className="btn-signal mt-8">
+                  <AiOutlineWhatsApp size={20} aria-hidden /> {page.cta.label}
+                </a>
+                <p className="mt-4 text-white/75">Mande fotos, vídeos e um relato do caso pelo WhatsApp. A primeira análise é gratuita e sem compromisso.</p>
+              </>
+            )}
           </div>
         </section>
 
@@ -113,13 +130,25 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
               ))}
             </div>
             <div className="mt-12 rounded-md bg-navy p-8 text-white">
-              <h2 className="display text-3xl">Conte o seu caso</h2>
+              <h2 className="display text-3xl">{page.closing?.title ?? "Conte o seu caso"}</h2>
               <p className="mt-3 text-lg leading-relaxed text-white/80">
-                Mande fotos, vídeos e um relato do que está acontecendo pelo WhatsApp. Quanto mais detalhe, melhor a avaliação. A primeira análise é gratuita e sem compromisso: dizemos o que o seu caso precisa e quanto custa.
+                {page.closing?.text ??
+                  "Mande fotos, vídeos e um relato do que está acontecendo pelo WhatsApp. Quanto mais detalhe, melhor a avaliação. A primeira análise é gratuita e sem compromisso: dizemos o que o seu caso precisa e quanto custa."}
               </p>
-              <a href={whatsapp(page.cta.message)} target="_blank" rel="noopener" className="btn-signal mt-6">
-                <AiOutlineWhatsApp size={20} aria-hidden /> {page.cta.label}
-              </a>
+              {page.cta.schedule ? (
+                <div className="mt-6 flex flex-wrap gap-3">
+                  <a href={SITE.scheduleUrl} target="_blank" rel="noopener" className="btn-signal">
+                    <BsCalendarCheck aria-hidden /> {page.cta.label}
+                  </a>
+                  <a href={whatsapp(page.cta.message)} target="_blank" rel="noopener" className="btn-light">
+                    <AiOutlineWhatsApp size={20} aria-hidden /> Falar no WhatsApp
+                  </a>
+                </div>
+              ) : (
+                <a href={whatsapp(page.cta.message)} target="_blank" rel="noopener" className="btn-signal mt-6">
+                  <AiOutlineWhatsApp size={20} aria-hidden /> {page.cta.label}
+                </a>
+              )}
             </div>
             {page.related && (
               <p className="mt-8 text-steel">
