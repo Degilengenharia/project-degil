@@ -18,7 +18,7 @@ export const catalog: CatalogItem[] = [
     tag: "Laudo em até 24h na locação",
     lead: "O registro completo do estado do imóvel, para o aluguel começar e terminar sem discussão e para receber o apartamento novo sem defeito.",
     points: [
-      { text: "Vistoria de locação: entrada, saída e revistoria, com fotos e vídeos de todos os ambientes" },
+      { text: "Vistoria de locação: entrada, saída e revistoria, com fotos e vídeos de todos os ambientes", href: "/vistoria-de-locacao" },
       { text: "Teste de portas, janelas, armários e dos itens elétricos e hidráulicos" },
       { text: "Saída comparada com a vistoria de entrada" },
       { text: "Vistoria de apartamento novo, na entrega das chaves pela construtora", href: "/vistoria-de-apartamento-novo" },

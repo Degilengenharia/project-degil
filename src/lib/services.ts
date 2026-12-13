@@ -10,11 +10,71 @@ export type ServicePageData = {
   includesTitle: string
   includes: string[]
   faq: { q: string; a: string }[]
-  cta: { label: string; message: string }
+  cta: { label: string; message: string; schedule?: boolean }
+  closing?: { title: string; text: string }
   related?: { label: string; href: string }[]
 }
 
 export const servicePages: ServicePageData[] = [
+  {
+    slug: "vistoria-de-locacao",
+    title: "Vistoria de locação em Porto Alegre e região metropolitana",
+    metaTitle: "Vistoria de locação em Porto Alegre e região | Laudo em até 24h | Degil Engenharia",
+    metaDescription:
+      "Vistoria de entrada, saída e revistoria de imóveis para aluguel, com fotos e vídeos de todos os ambientes e laudo em até 24 horas. Para imobiliárias, proprietários e inquilinos.",
+    tag: "Vistorias de imóvel",
+    lead:
+      "O registro completo do estado do imóvel na entrada e na saída do inquilino, com fotos e vídeos de cada ambiente. Assim o aluguel começa e termina sem discussão.",
+    whenTitle: "Quando fazer",
+    when: [
+      "Antes de entregar as chaves a um novo inquilino",
+      "Na devolução do imóvel, para comparar com a vistoria de entrada",
+      "Na revistoria, depois que o inquilino faz os reparos apontados",
+      "Quando o imóvel volta para o proprietário ou troca de imobiliária",
+    ],
+    includesTitle: "O que a vistoria registra",
+    includes: [
+      "Fotos e vídeos de todos os ambientes, inclusive área externa",
+      "Pisos, paredes, tetos e pintura, ambiente por ambiente",
+      "Portas, janelas, fechaduras e armários testados",
+      "Tomadas, interruptores, chuveiro, torneiras, ralos e descargas",
+      "Móveis e itens do imóvel mobiliado, um a um",
+      "Na saída, cada ponto comparado com a vistoria de entrada",
+      "Laudo pronto em até 24 horas, com link para o inquilino acompanhar",
+    ],
+    faq: [
+      {
+        q: "Em quanto tempo recebo o laudo?",
+        a: "Em até 24 horas depois da vistoria. O laudo chega por link, com as fotos e os vídeos de cada ambiente.",
+      },
+      {
+        q: "Alguém precisa acompanhar a vistoria?",
+        a: "Não é obrigatório. Basta combinar onde estará a chave. Se o proprietário ou o inquilino quiser acompanhar, informe o nome e o telefone no agendamento.",
+      },
+      {
+        q: "Como o inquilino contesta a vistoria?",
+        a: "Pelo link do próprio laudo, dentro do prazo do contrato. Analisamos cada ponto e registramos a resposta.",
+      },
+      {
+        q: "Vocês atendem imobiliárias?",
+        a: "Sim, a maior parte das nossas vistorias de locação é para imobiliárias. A equipe agenda pelo sistema, acompanha cada vistoria e recebe o laudo pronto para enviar ao inquilino.",
+      },
+      {
+        q: "Quanto custa?",
+        a: "Depende da metragem do imóvel, se é mobiliado e se tem área externa. Informe esses dados no agendamento ou pelo WhatsApp e respondemos com o valor.",
+      },
+    ],
+    cta: {
+      label: "Agendar vistoria",
+      message: "Olá! Vim pelo site e quero agendar uma vistoria de locação.",
+      schedule: true,
+    },
+    closing: {
+      title: "Agende a sua vistoria",
+      text: "Agende on-line informando o endereço, a metragem e onde estará a chave. Se preferir, fale com a gente pelo WhatsApp.",
+    },
+    related: [{ label: "Vistoria de apartamento novo, na entrega das chaves", href: "/vistoria-de-apartamento-novo" }],
+  },
   {
     slug: "vistoria-de-apartamento-novo",
     title: "Vistoria de apartamento novo em Porto Alegre e região metropolitana",
